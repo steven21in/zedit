@@ -1,0 +1,33 @@
+[package]
+name = "editor"
+version = "1.0.0"
+edition = "2024"
+description = "Text Editor: Zarus OS's editor for text files, with find and replace by regex, a program of its own"
+
+[lib]
+name = "editcore"
+path = "src/lib.rs"
+
+[[bin]]
+name = "editor"
+path = "src/main.rs"
+test = false
+bench = false
+
+[dependencies]
+lzapp = { path = "shared/apps/lzapp" }
+words = { path = "shared/apps/words" }
+crop = { version = "0.4.3", default-features = false }
+fancy-regex = { version = "0.22", default-features = false, features = ["unicode", "perf", "variable-lookbehinds"] }
+fontdue = { version = "0.9", default-features = false, features = ["hashbrown"] }
+
+[workspace]
+
+[profile.release]
+panic = "abort"
+opt-level = 3
+lto = true
+codegen-units = 1
+
+[profile.dev]
+panic = "abort"

@@ -1,0 +1,9 @@
+[package]
+name = "words"
+version = "0.1.0"
+edition = "2024"
+description = "Word suggestions and corrections for Zarus OS's on-screen keyboards"
+
+
+[profile.dev]
+opt-level = 2

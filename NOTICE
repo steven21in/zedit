@@ -1,0 +1,46 @@
+Text Editor
+===========
+
+The text editor of Zarus OS. Licensed under the Apache License, Version 2.0,
+see LICENSE.
+
+It contains cut-down copies of these typefaces, all under the SIL Open Font
+License 1.1:
+
+  Noto Sans Mono  copyright line and licence in fonts/LICENSE.txt
+  Inter           Copyright (C) The Inter Project Authors (https://github.com/rsms/inter),
+                  licence in shared/apps/browser/fonts/LICENSE.txt
+  Figtree, Space Grotesk, Nunito, "Serif" (made from Source Serif 4) and "Soft" (made
+  from Quicksand)  used by the tests only; copyright lines and licences beside
+                  them in shared/fonts
+
+The word list for suggestions (shared/assets/words.bin, used by the tests here) is made from
+SCOWL and SymSpell's frequency lists: copyright lines and licences in
+shared/assets/words-LICENSE.txt.
+
+How word suggestions and corrections behave (shared/apps/words) follows ideas
+of Android's LatinIME keyboard, Copyright (C) The Android Open Source Project;
+the code is our own.
+
+The Text Editor also contains these Rust libraries from crates.io, unchanged:
+
+  regex-automata, regex-syntax, fontdue, hashbrown, ttf-parser, str_indices, bit-set,
+  bit-vec, allocator-api2, equivalent           used under the Apache License 2.0
+                                                (https://www.apache.org/licenses/LICENSE-2.0)
+  foldhash             Copyright (c) 2024 Orson Peters, zlib License (https://zlib.net/zlib_license.html)
+
+  fancy-regex          Copyright 2015 The Fancy Regex Authors
+  crop                 Copyright (c) 2023 Riccardo Mazzarini
+  aho-corasick, memchr Copyright (c) 2015 Andrew Gallant
+  core_maths           Copyright (c) 2024 Robert Bastian
+  libm                 Copyright (c) 2018 Jorge Aparicio; parts from musl, (c) 2005-2020 Rich Felker, et al.
+  The last five under the MIT License:
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this
+software and associated documentation files (the "Software"), to deal in the Software
+without restriction, including without limitation the rights to use, copy, modify,
+merge, publish, distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to the following
+conditions: The above copyright notice and this permission notice (including the next
+paragraph) shall be included in all copies or substantial portions of the Software.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
